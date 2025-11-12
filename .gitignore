@@ -1,0 +1,27 @@
+# IDE
+.idea/
+.vscode/
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+**/.ipynb_checkpoints
+
+# Python cache (THIS WILL CATCH YOUR src/__pycache__)
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+.cache/
