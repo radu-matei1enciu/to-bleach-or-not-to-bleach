@@ -1,0 +1,283 @@
+Sample_ID,Reason
+10322434.0,Duplicate Sample_ID
+10329992.0,Duplicate Sample_ID
+10329491.0,Duplicate Sample_ID
+10330006.0,Duplicate Sample_ID
+10330776.0,Duplicate Sample_ID
+10323868.0,Duplicate Sample_ID
+10330530.0,Duplicate Sample_ID
+10329892.0,Duplicate Sample_ID
+10327590.0,Duplicate Sample_ID
+10275110.0,Duplicate Sample_ID
+10276398.0,Duplicate Sample_ID
+10274739.0,Duplicate Sample_ID
+10326707.0,Duplicate Sample_ID
+10330547.0,Duplicate Sample_ID
+10326841.0,Duplicate Sample_ID
+10326849.0,Duplicate Sample_ID
+10328513.0,Duplicate Sample_ID
+10275267.0,Duplicate Sample_ID
+10326723.0,Duplicate Sample_ID
+10290633.0,Duplicate Sample_ID
+10328138.0,Duplicate Sample_ID
+10330569.0,Duplicate Sample_ID
+10331344.0,Duplicate Sample_ID
+10327888.0,Duplicate Sample_ID
+10331601.0,Duplicate Sample_ID
+10328411.0,Duplicate Sample_ID
+10328421.0,Duplicate Sample_ID
+10326760.0,Duplicate Sample_ID
+10326765.0,Duplicate Sample_ID
+10329203.0,Duplicate Sample_ID
+10330878.0,Duplicate Sample_ID
+10274763.0,Min > Mean or Mean > Max
+10274918.0,Min > Mean or Mean > Max
+10275473.0,Min > Mean or Mean > Max
+10275497.0,Negative std dev
+10276886.0,Min > Mean or Mean > Max
+10322802.0,Min > Mean or Mean > Max
+10323441.0,Min > Mean or Mean > Max
+10324160.0,Negative std dev
+10324554.0,Min > Mean or Mean > Max
+10324640.0,Negative std dev
+10324688.0,Min > Mean or Mean > Max
+10324937.0,Negative std dev
+10325129.0,Negative std dev
+10325596.0,Min > Mean or Mean > Max
+10325716.0,Negative std dev
+10326196.0,Min > Mean or Mean > Max
+10326852.0,Negative std dev
+10326910.0,Min > Mean or Mean > Max
+10327556.0,Min > Mean or Mean > Max
+10327757.0,Negative std dev
+10328248.0,Negative std dev
+10328349.0,Negative std dev
+10328479.0,Min > Mean or Mean > Max
+10328857.0,Min > Mean or Mean > Max
+10328879.0,Min > Mean or Mean > Max
+10329024.0,Min > Mean or Mean > Max
+10329185.0,Min > Mean or Mean > Max
+10329292.0,Negative std dev
+10329846.0,Min > Mean or Mean > Max
+10329967.0,Negative std dev
+10330025.0,Negative std dev
+10330326.0,Min > Mean or Mean > Max
+10330479.0,Min > Mean or Mean > Max
+10330518.0,Negative std dev
+10330545.0,Min > Mean or Mean > Max
+10330828.0,Negative std dev
+10331069.0,Negative std dev
+10331342.0,Negative std dev
+10275096.0,Min > Mean or Mean > Max
+10323670.0,Negative std dev
+10324731.0,Min > Mean or Mean > Max
+10324755.0,Min > Mean or Mean > Max
+10325294.0,Min > Mean or Mean > Max
+10325366.0,Min > Mean or Mean > Max
+10326015.0,Negative std dev
+10326629.0,Min > Mean or Mean > Max
+10326943.0,Min > Mean or Mean > Max
+10329368.0,Negative std dev
+10329475.0,Min > Mean or Mean > Max
+10329518.0,Negative std dev
+10329940.0,Min > Mean or Mean > Max
+10330599.0,Negative std dev
+10274560.0,Negative depth: -13.1m
+10274764.0,Negative depth: -6.2m
+10274917.0,Unrealistic depth: 5455987.414706222m (must be 0-300m)
+10275483.0,Negative depth: -3.8m
+10275680.0,Unrealistic depth: 7785481.870791813m (must be 0-300m)
+10275757.0,Negative depth: -3.0m
+10276187.0,Negative depth: -6.1m
+10276507.0,Negative depth: -14.8m
+10276792.0,Negative depth: -4.4m
+10276864.0,Negative depth: -6.4m
+10326021.0,Negative depth: -6.65m
+10326349.0,Negative depth: -15.5m
+10326436.0,Negative depth: -9.8m
+10326730.0,Unrealistic depth: 3943215.432788813m (must be 0-300m)
+10327013.0,Negative depth: -5.5m
+10327948.0,Unrealistic depth: 3882493.503091508m (must be 0-300m)
+10328220.0,Unrealistic depth: 2733231.4492138377m (must be 0-300m)
+10328412.0,Negative depth: -10.0m
+10328641.0,Unrealistic depth: 1608774.9090015627m (must be 0-300m)
+10329194.0,Negative depth: -6.1m
+10329620.0,Unrealistic depth: 2693347.5121284346m (must be 0-300m)
+10329910.0,Unrealistic depth: 7574108.784526893m (must be 0-300m)
+10329920.0,Negative depth: -10.8m
+10330066.0,Negative depth: -0.5m
+10330483.0,Unrealistic depth: 8929910.939399082m (must be 0-300m)
+10330726.0,Negative depth: -7.0m
+10331113.0,Negative depth: -7.1m
+10274798.0,Negative depth: -6.2m
+10274856.0,Negative depth: -7.6m
+10275829.0,Negative depth: -3.4m
+10276166.0,Negative depth: -14.0m
+10276374.0,Negative depth: -18.7m
+10324016.0,Negative depth: -10.0m
+10325795.0,Negative depth: -14.35m
+10329382.0,Negative depth: -6.0m
+10329533.0,Negative depth: -14.0m
+10322654.0,Invalid turbidity: 0.0 (must be > 0)
+,"Invalid exposure: ""nan"" (must be exposed, sheltered, or sometimes)"
+10274517.0,Invalid Percent_Bleached: 164.9665293566277% (must be 0-100%)
+10274566.0,Invalid Percent_Bleached: 122.53667998091176% (must be 0-100%)
+10274618.0,Invalid Percent_Bleached: 125.06831212108966% (must be 0-100%)
+10274640.0,Invalid Percent_Bleached: -9.8% (must be 0-100%)
+10274643.0,Invalid Percent_Bleached: 105.99324447393798% (must be 0-100%)
+10274807.0,Invalid Percent_Bleached: 185.21632457685257% (must be 0-100%)
+10274868.0,Invalid Percent_Bleached: 156.3904610921717% (must be 0-100%)
+10275161.0,Invalid Percent_Bleached: 156.04051011365294% (must be 0-100%)
+10275232.0,Invalid Percent_Bleached: 199.3843829338851% (must be 0-100%)
+10275261.0,Invalid Percent_Bleached: 133.9096478908529% (must be 0-100%)
+10275301.0,Invalid Percent_Bleached: 161.61724695912375% (must be 0-100%)
+10275335.0,Invalid Percent_Bleached: -2.7% (must be 0-100%)
+10275339.0,Invalid Percent_Bleached: 115.66823847039784% (must be 0-100%)
+10275386.0,Invalid Percent_Bleached: 176.5850526838288% (must be 0-100%)
+10275390.0,Invalid Percent_Bleached: 112.76449607340254% (must be 0-100%)
+10275442.0,Invalid Percent_Bleached: 170.2465731605837% (must be 0-100%)
+10275523.0,Invalid Percent_Bleached: 184.36959233131864% (must be 0-100%)
+10275553.0,Invalid Percent_Bleached: 105.23600906916651% (must be 0-100%)
+10275637.0,Invalid Percent_Bleached: 130.1980078661773% (must be 0-100%)
+10275737.0,Invalid Percent_Bleached: 150.66932315242167% (must be 0-100%)
+10275866.0,Invalid Percent_Bleached: 159.67612268640949% (must be 0-100%)
+10275934.0,Invalid Percent_Bleached: 197.20781840135984% (must be 0-100%)
+10275935.0,Invalid Percent_Bleached: 177.54836860503917% (must be 0-100%)
+10275969.0,Invalid Percent_Bleached: 196.208376416858% (must be 0-100%)
+10276117.0,Invalid Percent_Bleached: -29.89% (must be 0-100%)
+10276219.0,Invalid Percent_Bleached: 126.92586974803108% (must be 0-100%)
+10276311.0,Invalid Percent_Bleached: 101.37142472413628% (must be 0-100%)
+10276324.0,Invalid Percent_Bleached: 173.5964923788493% (must be 0-100%)
+10276526.0,Invalid Percent_Bleached: 161.93513358669497% (must be 0-100%)
+10276638.0,Invalid Percent_Bleached: 188.3585967102384% (must be 0-100%)
+10276664.0,Invalid Percent_Bleached: -10.0% (must be 0-100%)
+10276834.0,Invalid Percent_Bleached: -6.35% (must be 0-100%)
+10290482.0,Invalid Percent_Bleached: -83.33% (must be 0-100%)
+10290520.0,Invalid Percent_Bleached: -90.41% (must be 0-100%)
+10290526.0,Invalid Percent_Bleached: 171.77720953403264% (must be 0-100%)
+10323557.0,Invalid Percent_Bleached: 121.70186897925694% (must be 0-100%)
+10323656.0,Invalid Percent_Bleached: 113.25471282549886% (must be 0-100%)
+10323922.0,Invalid Percent_Bleached: 167.90873094779624% (must be 0-100%)
+10324073.0,Invalid Percent_Bleached: 174.55591544233403% (must be 0-100%)
+10324092.0,Invalid Percent_Bleached: -1.0% (must be 0-100%)
+10324528.0,Invalid Percent_Bleached: 107.70332968259925% (must be 0-100%)
+10325044.0,Invalid Percent_Bleached: 150.6547563612663% (must be 0-100%)
+10325436.0,Invalid Percent_Bleached: 145.8984489789633% (must be 0-100%)
+10325481.0,Invalid Percent_Bleached: 102.40332016597584% (must be 0-100%)
+10325598.0,Invalid Percent_Bleached: 150.4865957766183% (must be 0-100%)
+10325663.0,Invalid Percent_Bleached: 152.4203964823416% (must be 0-100%)
+10325664.0,Invalid Percent_Bleached: -42.9% (must be 0-100%)
+10325674.0,Invalid Percent_Bleached: 145.81364081699542% (must be 0-100%)
+10325992.0,Invalid Percent_Bleached: -20.0% (must be 0-100%)
+10325993.0,Invalid Percent_Bleached: -31.0% (must be 0-100%)
+10326031.0,Invalid Percent_Bleached: 129.92239531660528% (must be 0-100%)
+10326143.0,Invalid Percent_Bleached: -68.42105263% (must be 0-100%)
+10326161.0,Invalid Percent_Bleached: 102.57175313473684% (must be 0-100%)
+10326162.0,Invalid Percent_Bleached: 106.1406027722664% (must be 0-100%)
+10326166.0,Invalid Percent_Bleached: 166.81926290959345% (must be 0-100%)
+10326251.0,Invalid Percent_Bleached: -29.6% (must be 0-100%)
+10326423.0,Invalid Percent_Bleached: 153.33341685060276% (must be 0-100%)
+10326442.0,Invalid Percent_Bleached: 159.49355177364984% (must be 0-100%)
+10326544.0,Invalid Percent_Bleached: 193.0772793128621% (must be 0-100%)
+10326600.0,Invalid Percent_Bleached: 176.72147272378575% (must be 0-100%)
+10326704.0,Invalid Percent_Bleached: 114.76379576299922% (must be 0-100%)
+10326734.0,Invalid Percent_Bleached: 170.0394295489965% (must be 0-100%)
+10326793.0,Invalid Percent_Bleached: -27.3% (must be 0-100%)
+10326882.0,Invalid Percent_Bleached: -25.0% (must be 0-100%)
+10326947.0,Invalid Percent_Bleached: 187.10934819022816% (must be 0-100%)
+10327257.0,Invalid Percent_Bleached: 102.38666160324532% (must be 0-100%)
+10327577.0,Invalid Percent_Bleached: 155.05549723202446% (must be 0-100%)
+10327691.0,Invalid Percent_Bleached: 108.78878870549175% (must be 0-100%)
+10327765.0,Invalid Percent_Bleached: 141.1266678360634% (must be 0-100%)
+10328216.0,Invalid Percent_Bleached: 136.86206404976633% (must be 0-100%)
+10328254.0,Invalid Percent_Bleached: -39.6% (must be 0-100%)
+10328516.0,Invalid Percent_Bleached: 116.22606669852054% (must be 0-100%)
+10328519.0,Invalid Percent_Bleached: -86.0% (must be 0-100%)
+10328547.0,Invalid Percent_Bleached: 148.93077108253766% (must be 0-100%)
+10328687.0,Invalid Percent_Bleached: 127.7884787175738% (must be 0-100%)
+10328725.0,Invalid Percent_Bleached: 120.72902987985248% (must be 0-100%)
+10328767.0,Invalid Percent_Bleached: 136.51308016066326% (must be 0-100%)
+10328906.0,Invalid Percent_Bleached: 181.6323841554396% (must be 0-100%)
+10329121.0,Invalid Percent_Bleached: 146.60746435469025% (must be 0-100%)
+10329122.0,Invalid Percent_Bleached: 164.53325215427066% (must be 0-100%)
+10329160.0,Invalid Percent_Bleached: 107.32269391364235% (must be 0-100%)
+10329183.0,Invalid Percent_Bleached: -2.8021978% (must be 0-100%)
+10329240.0,Invalid Percent_Bleached: 188.6427458964405% (must be 0-100%)
+10329465.0,Invalid Percent_Bleached: 177.51805469169838% (must be 0-100%)
+10329492.0,Invalid Percent_Bleached: -25.37179834% (must be 0-100%)
+10329506.0,Invalid Percent_Bleached: 149.77800604176844% (must be 0-100%)
+10329540.0,Invalid Percent_Bleached: -20.35383597% (must be 0-100%)
+10329676.0,Invalid Percent_Bleached: 140.54330942651995% (must be 0-100%)
+10329710.0,Invalid Percent_Bleached: 174.2623716437472% (must be 0-100%)
+10329860.0,Invalid Percent_Bleached: 107.08471041077358% (must be 0-100%)
+10329899.0,Invalid Percent_Bleached: 131.9318697188485% (must be 0-100%)
+10329909.0,Invalid Percent_Bleached: 198.14458105149052% (must be 0-100%)
+10329922.0,Invalid Percent_Bleached: 141.11849876471967% (must be 0-100%)
+10329968.0,Invalid Percent_Bleached: 182.77701267193876% (must be 0-100%)
+10329985.0,Invalid Percent_Bleached: 145.0838360295839% (must be 0-100%)
+10330151.0,Invalid Percent_Bleached: 105.0647908369291% (must be 0-100%)
+10330178.0,Invalid Percent_Bleached: 109.4229969515621% (must be 0-100%)
+10330439.0,Invalid Percent_Bleached: 130.6767823813515% (must be 0-100%)
+10330630.0,Invalid Percent_Bleached: -0.69444445% (must be 0-100%)
+10330725.0,Invalid Percent_Bleached: 173.99567256383068% (must be 0-100%)
+10330728.0,Invalid Percent_Bleached: 118.70436859118828% (must be 0-100%)
+10330846.0,Invalid Percent_Bleached: 163.9749126651161% (must be 0-100%)
+10330877.0,Invalid Percent_Bleached: 140.95471324387128% (must be 0-100%)
+10331002.0,Invalid Percent_Bleached: 109.06831177863292% (must be 0-100%)
+10331018.0,Invalid Percent_Bleached: 150.19465565471577% (must be 0-100%)
+10331270.0,Invalid Percent_Bleached: 142.06372372608206% (must be 0-100%)
+10331288.0,Invalid Percent_Bleached: 167.60870402092013% (must be 0-100%)
+10331327.0,Invalid Percent_Bleached: 178.498640888307% (must be 0-100%)
+10331358.0,Invalid Percent_Bleached: 129.78595142993842% (must be 0-100%)
+10331359.0,Invalid Percent_Bleached: 156.20914896447889% (must be 0-100%)
+10331375.0,Invalid Percent_Bleached: -6.35227272% (must be 0-100%)
+10331526.0,Invalid Percent_Bleached: -1.349431817% (must be 0-100%)
+10331574.0,Invalid Percent_Bleached: 183.01265982321613% (must be 0-100%)
+10331576.0,Invalid Percent_Bleached: 138.73582807432308% (must be 0-100%)
+10331635.0,Invalid Percent_Bleached: 188.33058957454136% (must be 0-100%)
+10274968.0,Invalid Percent_Bleached: -13.28% (must be 0-100%)
+10275199.0,Invalid Percent_Bleached: 135.66222482568014% (must be 0-100%)
+10275312.0,Invalid Percent_Bleached: 111.60921833222396% (must be 0-100%)
+10275464.0,Invalid Percent_Bleached: 167.5077377834765% (must be 0-100%)
+10275915.0,Invalid Percent_Bleached: -4.17% (must be 0-100%)
+10275981.0,Invalid Percent_Bleached: 168.22298136267815% (must be 0-100%)
+10276014.0,Invalid Percent_Bleached: 117.04882931975467% (must be 0-100%)
+10276024.0,Invalid Percent_Bleached: 196.9948402169233% (must be 0-100%)
+10276233.0,Invalid Percent_Bleached: 109.6518108366052% (must be 0-100%)
+10276270.0,Invalid Percent_Bleached: -52.17% (must be 0-100%)
+10276304.0,Invalid Percent_Bleached: 112.98390910338112% (must be 0-100%)
+10276376.0,Invalid Percent_Bleached: 141.6014165634431% (must be 0-100%)
+10276418.0,Invalid Percent_Bleached: 163.2868878637284% (must be 0-100%)
+10276541.0,Invalid Percent_Bleached: 158.44309811027966% (must be 0-100%)
+10290533.0,Invalid Percent_Bleached: 120.21782411513142% (must be 0-100%)
+10323948.0,Invalid Percent_Bleached: -9.2% (must be 0-100%)
+10325006.0,Invalid Percent_Bleached: -20.0% (must be 0-100%)
+10325323.0,Invalid Percent_Bleached: 172.1877200498146% (must be 0-100%)
+10325789.0,Invalid Percent_Bleached: 175.3954801792029% (must be 0-100%)
+10325959.0,Invalid Percent_Bleached: -10.0% (must be 0-100%)
+10325967.0,Invalid Percent_Bleached: -58.3% (must be 0-100%)
+10326886.0,Invalid Percent_Bleached: 158.33198286997492% (must be 0-100%)
+10326934.0,Invalid Percent_Bleached: 107.89494465391512% (must be 0-100%)
+10327563.0,Invalid Percent_Bleached: 194.542714715472% (must be 0-100%)
+10327635.0,Invalid Percent_Bleached: 179.9042980107019% (must be 0-100%)
+10327748.0,Invalid Percent_Bleached: 160.94938553933014% (must be 0-100%)
+10327840.0,Invalid Percent_Bleached: 185.3872855489258% (must be 0-100%)
+10327951.0,Invalid Percent_Bleached: 124.1670527446731% (must be 0-100%)
+10328223.0,Invalid Percent_Bleached: -25.0% (must be 0-100%)
+10328420.0,Invalid Percent_Bleached: 120.6154385276437% (must be 0-100%)
+10328589.0,Invalid Percent_Bleached: 152.71740396707742% (must be 0-100%)
+10328926.0,Invalid Percent_Bleached: -31.29287379% (must be 0-100%)
+10329400.0,Invalid Percent_Bleached: -1.8419489% (must be 0-100%)
+10329401.0,Invalid Percent_Bleached: 169.28565944814395% (must be 0-100%)
+10329510.0,Invalid Percent_Bleached: 139.28444186153197% (must be 0-100%)
+10329653.0,Invalid Percent_Bleached: 186.34900876690364% (must be 0-100%)
+10329834.0,Invalid Percent_Bleached: 140.05261542082312% (must be 0-100%)
+10329889.0,Invalid Percent_Bleached: 193.8933363210501% (must be 0-100%)
+10329942.0,Invalid Percent_Bleached: 114.0309771176415% (must be 0-100%)
+10330207.0,Invalid Percent_Bleached: 118.5564669592058% (must be 0-100%)
+10330448.0,Invalid Percent_Bleached: 103.20791425311803% (must be 0-100%)
+10330736.0,Invalid Percent_Bleached: 173.8139336066332% (must be 0-100%)
+10330885.0,Invalid Percent_Bleached: 105.83470653268002% (must be 0-100%)
+10331178.0,Invalid Percent_Bleached: 165.31028966170422% (must be 0-100%)
+10331231.0,Invalid Percent_Bleached: 184.58840450390872% (must be 0-100%)
+10331429.0,Invalid Percent_Bleached: 130.87737619589043% (must be 0-100%)
